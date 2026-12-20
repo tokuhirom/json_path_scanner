@@ -1,5 +1,5 @@
 # json\_path\_scanner
-[![CircleCI](https://circleci.com/gh/tokuhirom/json_path_scanner.svg?style=svg)](https://circleci.com/gh/tokuhirom/json_path_scanner)
+[![test](https://github.com/tokuhirom/json_path_scanner/actions/workflows/test.yml/badge.svg)](https://github.com/tokuhirom/json_path_scanner/actions/workflows/test.yml)
 
 Scan JSON and returns list of JSON path and value.
 
