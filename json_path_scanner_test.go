@@ -96,7 +96,7 @@ func TestMap(t *testing.T) {
 	}
 }
 
-func ExampleSynopsys() {
+func Example_synopsys() {
 	ch := make(chan *PathValue)
 	go func() {
 		var m interface{}
@@ -119,7 +119,7 @@ func ExampleSynopsys() {
 		fmt.Printf("%s => %v\n", p.Path, p.Value)
 	}
 
-	// Unordered  output:
+	// Unordered output:
 	// $.hoge => fuga
 	// $.x[0].y => 3
 	// $.x[0].z[0] => 1
